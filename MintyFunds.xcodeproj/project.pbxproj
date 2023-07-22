@@ -21,6 +21,7 @@
 		5C73F6B72A6BCEAB001CC1EE /* TabBarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6B62A6BCEAB001CC1EE /* TabBarButton.swift */; };
 		5C73F6BD2A6C32F2001CC1EE /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */; };
 		5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6BE2A6C3FF1001CC1EE /* CardModifier.swift */; };
+		5C73F6C22A6C432C001CC1EE /* FinanceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6C12A6C432C001CC1EE /* FinanceCardView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,6 +40,7 @@
 		5C73F6B62A6BCEAB001CC1EE /* TabBarButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarButton.swift; sourceTree = "<group>"; };
 		5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderView.swift; sourceTree = "<group>"; };
 		5C73F6BE2A6C3FF1001CC1EE /* CardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardModifier.swift; sourceTree = "<group>"; };
+		5C73F6C12A6C432C001CC1EE /* FinanceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceCardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -112,6 +114,7 @@
 			children = (
 				5C73F6B82A6BCF1C001CC1EE /* TabBar */,
 				5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */,
+				5C73F6C12A6C432C001CC1EE /* FinanceCardView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -219,6 +222,7 @@
 				5C73F68F2A6B8574001CC1EE /* ContentView.swift in Sources */,
 				5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */,
 				5C73F6B52A6BCE54001CC1EE /* CustomTabBar.swift in Sources */,
+				5C73F6C22A6C432C001CC1EE /* FinanceCardView.swift in Sources */,
 				5C73F6B72A6BCEAB001CC1EE /* TabBarButton.swift in Sources */,
 				5C73F6A42A6B9E13001CC1EE /* MortgageView.swift in Sources */,
 				5C73F6AA2A6B9E3D001CC1EE /* HelpView.swift in Sources */,

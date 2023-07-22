@@ -13,10 +13,16 @@ struct HomeView: View {
     
     var body: some View {
         NavigationView {
-            HeaderView(title: "Yelka", subtitle: "Manika 💎")
-            Text("Home")
-                .navigationTitle("Home")
+            
+            VStack {
+                HeaderView()
+                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
+                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
+                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
+            }
+            .navigationTitle("MintyFunds")
          
+            
             
         }
     }

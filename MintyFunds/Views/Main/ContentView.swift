@@ -9,9 +9,9 @@ import SwiftUI
 
 struct ContentView: View {
     @State private var selectedTab: String = "house"
-    
+  
     var body: some View {
-        
+       
         VStack {
             
                if selectedTab == "house" {
