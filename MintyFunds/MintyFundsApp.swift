@@ -12,6 +12,8 @@ struct MintyFundsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                
         }
+    
     }
 }

@@ -1,0 +1,75 @@
+//
+//  CustomTabBar.swift
+//  MintyFunds
+//
+//  Created by Yelka Kariywasam on 7/22/23.
+//
+
+import SwiftUI
+
+struct CustomTabBar: View {
+    
+    @Binding var selectedTab: String
+    
+    // Storing Each Tab Midpoints to animate it in future ...
+    @State var tabPoints: [CGFloat] = []
+    
+    var body: some View {
+        
+        HStack(spacing:0){
+            // Tab Bar Button ....
+            
+            TabBarButton(image: "house", selectedTab: $selectedTab, tabPoints: $tabPoints)
+            
+            TabBarButton(image: "chart.bar", selectedTab: $selectedTab, tabPoints: $tabPoints)
+            
+            TabBarButton(image: "circle", selectedTab: $selectedTab, tabPoints: $tabPoints)
+            
+            TabBarButton(image: "key", selectedTab: $selectedTab, tabPoints: $tabPoints)
+
+            TabBarButton(image: "questionmark.circle", selectedTab: $selectedTab, tabPoints: $tabPoints)
+            
+        }
+        .padding()
+        .background(
+            Color("Dark Brown")
+                .clipShape(TabCurve(tabPoint:getCurvePoint() - 15))
+        )
+        .overlay (
+            Circle()
+                .fill(Color("Dark Brown"))
+                .frame(width:10, height: 10)
+                .offset(x: getCurvePoint() - 20 )
+            , alignment: .bottomLeading
+        )
+        .cornerRadius(30)
+        .padding(.horizontal)
+    }
+    // extracting point
+    func getCurvePoint()->CGFloat {
+        
+        // If Tabpoint is empty
+        if tabPoints.isEmpty {
+            return 10
+        }else {
+            switch selectedTab {
+            case "house":
+                return tabPoints[0]
+            case "chart.bar":
+                return tabPoints[1]
+            case "circle":
+                return tabPoints[2]
+            case "key":
+                return tabPoints[3]
+            default:
+                return tabPoints[4]
+            }
+        }
+    }
+}
+
+struct CustomTabBar_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+    }
+}

@@ -8,8 +8,17 @@
 import SwiftUI
 
 struct HomeView: View {
+    
+    @State var selectedTab = "house"
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        NavigationView {
+            HeaderView(title: "Yelka", subtitle: "Manika 💎")
+            Text("Home")
+                .navigationTitle("Home")
+         
+            
+        }
     }
 }
 

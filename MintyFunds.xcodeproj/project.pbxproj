@@ -16,6 +16,11 @@
 		5C73F6A62A6B9E24001CC1EE /* LoanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A52A6B9E24001CC1EE /* LoanView.swift */; };
 		5C73F6A82A6B9E30001CC1EE /* SavingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */; };
 		5C73F6AA2A6B9E3D001CC1EE /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */; };
+		5C73F6B12A6BCD0A001CC1EE /* TabCurve.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6B02A6BCD0A001CC1EE /* TabCurve.swift */; };
+		5C73F6B52A6BCE54001CC1EE /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6B42A6BCE54001CC1EE /* CustomTabBar.swift */; };
+		5C73F6B72A6BCEAB001CC1EE /* TabBarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6B62A6BCEAB001CC1EE /* TabBarButton.swift */; };
+		5C73F6BD2A6C32F2001CC1EE /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */; };
+		5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6BE2A6C3FF1001CC1EE /* CardModifier.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,6 +34,11 @@
 		5C73F6A52A6B9E24001CC1EE /* LoanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanView.swift; sourceTree = "<group>"; };
 		5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsView.swift; sourceTree = "<group>"; };
 		5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		5C73F6B02A6BCD0A001CC1EE /* TabCurve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabCurve.swift; sourceTree = "<group>"; };
+		5C73F6B42A6BCE54001CC1EE /* CustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBar.swift; sourceTree = "<group>"; };
+		5C73F6B62A6BCEAB001CC1EE /* TabBarButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarButton.swift; sourceTree = "<group>"; };
+		5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderView.swift; sourceTree = "<group>"; };
+		5C73F6BE2A6C3FF1001CC1EE /* CardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardModifier.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -80,6 +90,7 @@
 		5C73F69B2A6B9901001CC1EE /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				5C73F6C02A6C41A8001CC1EE /* View Modifiers */,
 				5C73F69E2A6B9D48001CC1EE /* Components */,
 				5C73F69C2A6B992D001CC1EE /* Main */,
 			);
@@ -90,6 +101,7 @@
 			isa = PBXGroup;
 			children = (
 				5C73F68E2A6B8574001CC1EE /* ContentView.swift */,
+				5C73F6B42A6BCE54001CC1EE /* CustomTabBar.swift */,
 				5C73F6A02A6B9DAE001CC1EE /* Pages */,
 			);
 			path = Main;
@@ -98,6 +110,8 @@
 		5C73F69E2A6B9D48001CC1EE /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				5C73F6B82A6BCF1C001CC1EE /* TabBar */,
+				5C73F6BC2A6C32F2001CC1EE /* HeaderView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -112,6 +126,23 @@
 				5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */,
 			);
 			path = Pages;
+			sourceTree = "<group>";
+		};
+		5C73F6B82A6BCF1C001CC1EE /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				5C73F6B62A6BCEAB001CC1EE /* TabBarButton.swift */,
+				5C73F6B02A6BCD0A001CC1EE /* TabCurve.swift */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		5C73F6C02A6C41A8001CC1EE /* View Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				5C73F6BE2A6C3FF1001CC1EE /* CardModifier.swift */,
+			);
+			path = "View Modifiers";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -186,11 +217,16 @@
 			files = (
 				5C73F6A22A6B9DDD001CC1EE /* HomeView.swift in Sources */,
 				5C73F68F2A6B8574001CC1EE /* ContentView.swift in Sources */,
+				5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */,
+				5C73F6B52A6BCE54001CC1EE /* CustomTabBar.swift in Sources */,
+				5C73F6B72A6BCEAB001CC1EE /* TabBarButton.swift in Sources */,
 				5C73F6A42A6B9E13001CC1EE /* MortgageView.swift in Sources */,
 				5C73F6AA2A6B9E3D001CC1EE /* HelpView.swift in Sources */,
 				5C73F68D2A6B8574001CC1EE /* MintyFundsApp.swift in Sources */,
+				5C73F6BD2A6C32F2001CC1EE /* HeaderView.swift in Sources */,
 				5C73F6A82A6B9E30001CC1EE /* SavingsView.swift in Sources */,
 				5C73F6A62A6B9E24001CC1EE /* LoanView.swift in Sources */,
+				5C73F6B12A6BCD0A001CC1EE /* TabCurve.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
