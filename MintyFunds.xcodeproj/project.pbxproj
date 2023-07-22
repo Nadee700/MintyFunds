@@ -11,6 +11,11 @@
 		5C73F68F2A6B8574001CC1EE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F68E2A6B8574001CC1EE /* ContentView.swift */; };
 		5C73F6912A6B8575001CC1EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5C73F6902A6B8575001CC1EE /* Assets.xcassets */; };
 		5C73F6942A6B8575001CC1EE /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5C73F6932A6B8575001CC1EE /* Preview Assets.xcassets */; };
+		5C73F6A22A6B9DDD001CC1EE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A12A6B9DDD001CC1EE /* HomeView.swift */; };
+		5C73F6A42A6B9E13001CC1EE /* MortgageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A32A6B9E13001CC1EE /* MortgageView.swift */; };
+		5C73F6A62A6B9E24001CC1EE /* LoanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A52A6B9E24001CC1EE /* LoanView.swift */; };
+		5C73F6A82A6B9E30001CC1EE /* SavingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */; };
+		5C73F6AA2A6B9E3D001CC1EE /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +24,11 @@
 		5C73F68E2A6B8574001CC1EE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		5C73F6902A6B8575001CC1EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5C73F6932A6B8575001CC1EE /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		5C73F6A12A6B9DDD001CC1EE /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5C73F6A32A6B9E13001CC1EE /* MortgageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MortgageView.swift; sourceTree = "<group>"; };
+		5C73F6A52A6B9E24001CC1EE /* LoanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanView.swift; sourceTree = "<group>"; };
+		5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsView.swift; sourceTree = "<group>"; };
+		5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,7 +62,7 @@
 			isa = PBXGroup;
 			children = (
 				5C73F68C2A6B8574001CC1EE /* MintyFundsApp.swift */,
-				5C73F68E2A6B8574001CC1EE /* ContentView.swift */,
+				5C73F69B2A6B9901001CC1EE /* Views */,
 				5C73F6902A6B8575001CC1EE /* Assets.xcassets */,
 				5C73F6922A6B8575001CC1EE /* Preview Content */,
 			);
@@ -65,6 +75,43 @@
 				5C73F6932A6B8575001CC1EE /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5C73F69B2A6B9901001CC1EE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5C73F69E2A6B9D48001CC1EE /* Components */,
+				5C73F69C2A6B992D001CC1EE /* Main */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5C73F69C2A6B992D001CC1EE /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				5C73F68E2A6B8574001CC1EE /* ContentView.swift */,
+				5C73F6A02A6B9DAE001CC1EE /* Pages */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		5C73F69E2A6B9D48001CC1EE /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		5C73F6A02A6B9DAE001CC1EE /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				5C73F6A12A6B9DDD001CC1EE /* HomeView.swift */,
+				5C73F6A32A6B9E13001CC1EE /* MortgageView.swift */,
+				5C73F6A52A6B9E24001CC1EE /* LoanView.swift */,
+				5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */,
+				5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */,
+			);
+			path = Pages;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -137,8 +184,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5C73F6A22A6B9DDD001CC1EE /* HomeView.swift in Sources */,
 				5C73F68F2A6B8574001CC1EE /* ContentView.swift in Sources */,
+				5C73F6A42A6B9E13001CC1EE /* MortgageView.swift in Sources */,
+				5C73F6AA2A6B9E3D001CC1EE /* HelpView.swift in Sources */,
 				5C73F68D2A6B8574001CC1EE /* MintyFundsApp.swift in Sources */,
+				5C73F6A82A6B9E30001CC1EE /* SavingsView.swift in Sources */,
+				5C73F6A62A6B9E24001CC1EE /* LoanView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
