@@ -8,9 +8,7 @@
 import SwiftUI
 
 struct MortgageView: View {
-    
- 
-    
+
     @State private var mortageLoanAmount = ""
     @State private var interest = ""
     @State private var monthlyPayment = ""
@@ -20,7 +18,7 @@ struct MortgageView: View {
     @State private var alertMessage = ""
     
     var body: some View {
-        NavigationView {
+//        NavigationView {
             VStack {
                 Form {
                     VStack(alignment: .leading, spacing: 0) {
@@ -86,7 +84,7 @@ struct MortgageView: View {
                         
                     }
                     .navigationTitle("Mortgage")
-                }
+//                }
                 .alert(isPresented: $showAlert) {
                     Alert(title: Text(alertMessage))
                     

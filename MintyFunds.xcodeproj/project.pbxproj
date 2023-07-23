@@ -27,6 +27,7 @@
 		5C73F6C92A6D2667001CC1EE /* TextLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6C82A6D2667001CC1EE /* TextLabel.swift */; };
 		5C73F6CC2A6D3981001CC1EE /* MortgageCalculations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6CB2A6D3981001CC1EE /* MortgageCalculations.swift */; };
 		5C73F6CE2A6D5DAE001CC1EE /* SavingsCalculations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6CD2A6D5DAE001CC1EE /* SavingsCalculations.swift */; };
+		5C73F6D02A6D844A001CC1EE /* Savings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F6CF2A6D844A001CC1EE /* Savings.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -51,6 +52,7 @@
 		5C73F6C82A6D2667001CC1EE /* TextLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextLabel.swift; sourceTree = "<group>"; };
 		5C73F6CB2A6D3981001CC1EE /* MortgageCalculations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MortgageCalculations.swift; sourceTree = "<group>"; };
 		5C73F6CD2A6D5DAE001CC1EE /* SavingsCalculations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsCalculations.swift; sourceTree = "<group>"; };
+		5C73F6CF2A6D844A001CC1EE /* Savings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Savings.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -139,6 +141,7 @@
 				5C73F6A52A6B9E24001CC1EE /* LoanView.swift */,
 				5C73F6A72A6B9E30001CC1EE /* SavingsView.swift */,
 				5C73F6A92A6B9E3D001CC1EE /* HelpView.swift */,
+				5C73F6CF2A6D844A001CC1EE /* Savings.swift */,
 			);
 			path = Pages;
 			sourceTree = "<group>";
@@ -255,6 +258,7 @@
 				5C73F6CE2A6D5DAE001CC1EE /* SavingsCalculations.swift in Sources */,
 				5C73F6C72A6D05C6001CC1EE /* LoanCalculations.swift in Sources */,
 				5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */,
+				5C73F6D02A6D844A001CC1EE /* Savings.swift in Sources */,
 				5C73F6B52A6BCE54001CC1EE /* CustomTabBar.swift in Sources */,
 				5C73F6C22A6C432C001CC1EE /* FinanceCardView.swift in Sources */,
 				5C73F6CC2A6D3981001CC1EE /* MortgageCalculations.swift in Sources */,

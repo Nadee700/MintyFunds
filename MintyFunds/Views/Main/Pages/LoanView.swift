@@ -11,7 +11,7 @@ struct LoanView: View {
     @State private var alertMessage = ""
     
     var body: some View {
-        NavigationView {
+//        NavigationView {
             VStack {
                 Form {
                     VStack(alignment: .leading, spacing: 0) {
@@ -72,12 +72,11 @@ struct LoanView: View {
                     })
                     .buttonStyle(.borderedProminent)
                     .tint((Color("Light Purple")))
-                    .padding(.top, 10)
-//                    .listRowInsets(EdgeInsets())
-                    .cornerRadius(20)
+                    // .listRowInsets(EdgeInsets())
+                    .cornerRadius(30)
                 }
                 .navigationTitle("Loan")
-            }
+//            }
             .alert(isPresented: $showAlert) {
                 Alert(title: Text(alertMessage))
             }

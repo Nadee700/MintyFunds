@@ -38,7 +38,7 @@ struct TabBarButton: View {
                     // Filling the color if it' selected ...
                     
                     Image(systemName: "\(image)\(selectedTab == image ? ".fill":"")")
-                        .font(.system(size:25, weight: .semibold))
+                        .font(.system(size:20, weight: .semibold))
                         .foregroundColor(Color(.white))
                     
                     // Lifting View ...
@@ -50,6 +50,6 @@ struct TabBarButton: View {
             )
         }
         // MaxHeight ...
-        .frame(height:40)
+        .frame(height:30)
     }
 }

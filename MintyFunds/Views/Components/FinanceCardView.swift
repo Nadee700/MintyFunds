@@ -8,34 +8,47 @@
 import SwiftUI
 
 struct FinanceCardView: View {
-    var image: String
-        var title: String
-        var type: String
+    @State private var isHovered = false
 
-        var body: some View {
-            HStack(alignment: .center) {
-                Image(image)
-                    .resizable()
-                    .aspectRatio(contentMode: .fit)
-                    .frame(width: 100)
-                    .padding(.all, 15)
-                
-                VStack(alignment: .leading) {
-                    Text(title)
-                        .font(.system(size: 26, weight: .bold, design: .default))
-                        .foregroundColor(.white)
-                    Text(type)
-                        .font(.system(size: 16, weight: .bold, design: .default))
-                        .foregroundColor(.gray)
-                }.padding(.trailing, 20)
-                Spacer()
+    var image: String
+    var title: String
+    var type: String
+
+    var body: some View {
+        HStack(alignment: .center) {
+            Image(image)
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+                .frame(width: 100)
+                .padding(.all, 15)
+                .scaleEffect(isHovered ? 1.1 : 1.0) // Scale up when hovered
+
+            VStack(alignment: .leading) {
+                Text(title)
+                    .font(.system(size: 26, weight: .bold, design: .default))
+                    .foregroundColor(.white)
+                    .opacity(isHovered ? 0.8 : 1.0) // Reduce opacity when hovered
+                Text(type)
+                    .font(.system(size: 16, weight: .bold, design: .default))
+                    .foregroundColor(.white)
             }
-            .frame(maxWidth: .infinity, alignment: .center)
-//            .background(Color(red: 32/255, green: 36/255, blue: 38/255))
-            .background(Color("Dark Purple"))
-            .modifier(CardModifier())
-            .padding(.all, 10)
+            .padding(.trailing, 20)
+            .scaleEffect(isHovered ? 1.1 : 1.0) // Scale up when hovered
+            Spacer()
         }
+        .frame(maxWidth: .infinity, alignment: .center)
+        .background(
+            LinearGradient(gradient: Gradient(colors: [Color("Dark Purple"), Color("Light")]), startPoint: .leading, endPoint: .trailing)
+        )
+        .cornerRadius(10)
+        .shadow(radius: isHovered ? 10 : 5) // Add a shadow when hovered
+        .padding(.all, 10)
+        .onHover { hovered in
+            withAnimation {
+                isHovered = hovered
+            }
+        }
+    }
 }
 
 struct FinanceCardView_Previews: PreviewProvider {

@@ -32,7 +32,7 @@ struct CustomTabBar: View {
         }
         .padding()
         .background(
-            Color("Dark Purple 1")
+            Color("Brown")
                 .clipShape(TabCurve(tabPoint:getCurvePoint() - 15))
         )
         .overlay (
