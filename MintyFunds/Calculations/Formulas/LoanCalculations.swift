@@ -108,23 +108,37 @@ func findLoanMonthlyPayment(interest: Double, loanAmount: Double, termsInMonths:
         N = (log(D/(D-PV)) / log(1+I))
 */
 
-func findLoanTermsInMonths(interest: Double, loanAmount: Double, monthlyPayment: Double) -> Int {
-    // To find the minimum monthly payment
-    let minMonthlyPayment = findLoanMonthlyPayment(interest: interest, loanAmount: loanAmount, termsInMonths: 1) - loanAmount
-    
-    if Int(monthlyPayment) <= Int(minMonthlyPayment) {
-        return 0
-    }
-    
-    let PMT = monthlyPayment
-    let P = loanAmount
-    let I = (interest / 100.0) / 12
-    let D = PMT / I
-    let N = (log(D / (D - P)) / log(1 + I))
-    return Int(N)
-}
+//func findLoanTermsInMonths(interest: Double, loanAmount: Double, monthlyPayment: Double) -> Int {
+//    // To find the minimum monthly payment
+//    let minMonthlyPayment = findLoanMonthlyPayment(interest: interest, loanAmount: loanAmount, termsInMonths: 1) - loanAmount
+//
+//    if Int(monthlyPayment) <= Int(minMonthlyPayment) {
+//        return 0
+//    }
+//
+//    let PMT = monthlyPayment
+//    let P = loanAmount
+//    let I = (interest / 100.0) / 12
+//    let D = PMT / I
+//    let N = (log(D / (D - P)) / log(1 + I))
+//    return Int(N)
+//}
+//
+//// To indicate runtime errors during the calculations
+//enum calculationErr: Error {
+//    case runtimeError(String)
+//}
 
-/// To indicate runtime errors during the calculations
-enum calculationErr: Error {
-    case runtimeError(String)
+func findLoanTermsInMonths(interest: Double, loanAmount: Double, monthlyPayment: Double) -> Double {
+    if interest == 0 {
+        // If the interest rate is 0, return 0 to avoid division by zero
+        return 0
+    } else {
+        // Calculate the number of terms in months using the formula for loan amortization
+        let monthlyInterestRate = interest / (12 * 100) // Convert annual interest rate to monthly rate
+        let numerator = log(monthlyPayment) - log(monthlyPayment - (loanAmount * monthlyInterestRate))
+        let denominator = log(1 + monthlyInterestRate)
+        let termsInMonths = numerator / denominator
+        return termsInMonths
+    }
 }

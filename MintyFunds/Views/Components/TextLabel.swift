@@ -16,6 +16,7 @@ struct TextLabel: View {
             .foregroundColor(.gray)
             .labelStyle(.titleOnly)
             .padding(.bottom, 8)
+            .padding(.top, 12)
     }
 }
 
