@@ -10,8 +10,14 @@ import SwiftUI
 struct HelpView: View {
     var body: some View {
         NavigationView {
-            Text("Help")
-                .navigationTitle("Help")
+            
+            VStack {
+                
+                FinanceCardView(image: "Savings", title: "Savings", type: "Powerful Savings Projections.")
+                FinanceCardView(image: "Mortgage", title: "Mortgage", type: "Accurate Mortgage Rates")
+                FinanceCardView(image: "Loan", title: "Loan", type: "Instant Loan Payments")
+            }
+            .navigationTitle("Help")
         }
     }
 }

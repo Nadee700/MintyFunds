@@ -12,7 +12,7 @@ struct HeaderView: View {
         
         ZStack() {
             Ellipse()
-                .fill(Color("Dark Brown"))
+                .fill(Color("Light Blue"))
                 .frame(width: UIScreen.main.bounds.width * 1.4, height: UIScreen.main.bounds.height * 0.33)
                 .position(x: UIScreen.main.bounds.width / 2.35, y: UIScreen.main.bounds.height * 0.1)
                 .shadow(radius: 3)

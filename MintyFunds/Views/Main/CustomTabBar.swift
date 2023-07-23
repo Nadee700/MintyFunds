@@ -32,17 +32,17 @@ struct CustomTabBar: View {
         }
         .padding()
         .background(
-            Color("Dark Brown")
+            Color("Dark Purple 1")
                 .clipShape(TabCurve(tabPoint:getCurvePoint() - 15))
         )
         .overlay (
             Circle()
-                .fill(Color("Dark Brown"))
+                .fill(Color("Dark Purple"))
                 .frame(width:10, height: 10)
                 .offset(x: getCurvePoint() - 20 )
             , alignment: .bottomLeading
         )
-        .cornerRadius(30)
+        .cornerRadius(10)
         .padding(.horizontal)
     }
     // extracting point

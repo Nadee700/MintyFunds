@@ -15,10 +15,10 @@ struct HomeView: View {
         NavigationView {
             
             VStack {
-                HeaderView()
-                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
-                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
-                FinanceCardView(image: "loan", title: "gemba", type: "ura", price: 0)
+//                HeaderView()
+                FinanceCardView(image: "Savings", title: "Savings", type: "Powerful Savings Projections.")
+                FinanceCardView(image: "Mortgage", title: "Mortage", type: "Accurate Mortgage Rates")
+                FinanceCardView(image: "Loan", title: "Loan", type: "Instant Loan Payments")
             }
             .navigationTitle("MintyFunds")
          

@@ -16,17 +16,13 @@ struct TabBarButton: View {
         
         // For getting mid point of each button for curve animation ...
         GeometryReader { reader -> AnyView in
-           
-            // Extracting Midpoint and storing ...
-            let midX = reader.frame(in: .global).midX
+            let midX = reader.frame(in: .global).midX   // Extracting Midpoint and storing ...
             
             DispatchQueue.main.async {
-                // Avoiding junk data
-                if tabPoints.count <= 5 {
+                if tabPoints.count <= 5 {  // Avoiding junk data
                     tabPoints.append(midX)
                 }
             }
-            
             
             return AnyView (
                 Button(action: {
@@ -36,8 +32,8 @@ struct TabBarButton: View {
                         response:0.6,
                         dampingFraction: 0.5,
                         blendDuration:0.5)) {
-                        selectedTab = image
-                    }
+                            selectedTab = image
+                        }
                 }, label: {
                     // Filling the color if it' selected ...
                     
@@ -50,16 +46,10 @@ struct TabBarButton: View {
                         .offset(y: selectedTab == image ? -10:0)
                 })
                 // Max Frame ....
-                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
-           )
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+            )
         }
         // MaxHeight ...
-        .frame(height:50)
+        .frame(height:40)
     }
 }
-
-//struct TabBarButton_Previews: PreviewProvider {
-//    static var previews: some View {
-//        TabBarButton(image: "house", selectedTab: "house")
-//    }
-//}
