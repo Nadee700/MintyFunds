@@ -9,9 +9,9 @@ import Foundation
 
 //MARK: - Calculation for missing values - savings without Regular Contributions
 
-func findSavingsWithoutRC_PresentValue(interest: Double, compoundsPerYear: Double, futureValue: Double, noOfYears: Double) -> Double {
+func findSavingsWithoutRC_PresentAmount(interest: Double, compoundsPerYear: Double, futureAmount: Double, noOfYears: Double) -> Double {
 
-    let FV = Double(futureValue)
+    let FV = Double(futureAmount)
     let I = Double(interest) / 100
     let N = Double(noOfYears)
     let CPY = Double(compoundsPerYear)
@@ -20,9 +20,9 @@ func findSavingsWithoutRC_PresentValue(interest: Double, compoundsPerYear: Doubl
     return PV
 
 }
-func findSavingsWithoutRC_FutureValue(presentValue: Double, interest: Double, compoundsPerYear: Double, noOfYears: Double) -> Double {
+func findSavingsWithoutRC_FutureAmount(presentAmount: Double, interest: Double, compoundsPerYear: Double, noOfYears: Double) -> Double {
 
-    let PV = Double(presentValue)
+    let PV = Double(presentAmount)
     let I = Double(interest) / 100
     let N = Double(noOfYears)
     let CPY = Double(compoundsPerYear)
@@ -32,10 +32,10 @@ func findSavingsWithoutRC_FutureValue(presentValue: Double, interest: Double, co
 
 }
 
-func findSavingsWithoutRC_NoOfPayments(presentValue: Double, interest: Double, compoundsPerYear: Double, futureValue: Double) -> Double {
+func findSavingsWithoutRC_NoOfYears(presentAmount: Double, interest: Double, compoundsPerYear: Double, futureAmount: Double) -> Double {
 
-    let PV = Double(presentValue)
-    let FV = Double(futureValue)
+    let PV = Double(presentAmount)
+    let FV = Double(futureAmount)
     let I = Double(interest) / 100
     let CPY = Double(compoundsPerYear)
     let N = Double(log(FV / PV) / (CPY * log(1 + (I / CPY))))
@@ -44,10 +44,10 @@ func findSavingsWithoutRC_NoOfPayments(presentValue: Double, interest: Double, c
 
 }
 
-func findSavngsWithoutRC_Interest(presentValue: Double, compoundsPerYear: Double, futureValue: Double, noOfYears: Double) -> Double {
+func findSavngsWithoutRC_Interest(presentAmount: Double, compoundsPerYear: Double, futureAmount: Double, noOfYears: Double) -> Double {
 
-    let PV = Double(presentValue)
-    let FV = Double(futureValue)
+    let PV = Double(presentAmount)
+    let FV = Double(futureAmount)
     let CPY = Double(compoundsPerYear)
     let N = Double(noOfYears)
     let I = Double(CPY * (pow(FV / PV, (1 / (CPY * N))) - 1))
@@ -58,10 +58,10 @@ func findSavngsWithoutRC_Interest(presentValue: Double, compoundsPerYear: Double
 
 //MARK: - Calculation for missing values - savings with Regular Contributions
 
-func findSavingsWithRC_PresentValue(BeginPaymentTime: Bool, interest: Double, compoundsPerYear: Double, futureValue: Double, noOfYears: Double, paymentValue: Double) -> Double {
+func findSavingsWithRC_PresentAmount(BeginPaymentTime: Bool, interest: Double, compoundsPerYear: Double, futureAmount: Double, noOfYears: Double, withRCAmount: Double) -> Double {
     
-    let FV = Double(futureValue)
-    let PMT = Double(paymentValue)
+    let FV = Double(futureAmount)
+    let PMT = Double(withRCAmount)
     let I = Double(interest) / 100
     let CPY = Double(compoundsPerYear)
     let N = Double(noOfYears)
@@ -78,10 +78,10 @@ func findSavingsWithRC_PresentValue(BeginPaymentTime: Bool, interest: Double, co
     
 }
 
-func findSavingsWithRC_PaymentValue(BeginPaymentTime: Bool, presentValue: Double, interest: Double, compoundsPerYear: Double, futureValue: Double, noOfYears: Double) -> Double {
+func findSavingsWithRC_withRCAmount(BeginPaymentTime: Bool, presentAmount: Double, interest: Double, compoundsPerYear: Double, futureAmount: Double, noOfYears: Double) -> Double {
 
-    let FV = Double(futureValue)
-    let PV = Double(presentValue)
+    let FV = Double(futureAmount)
+    let PV = Double(presentAmount)
     let I = Double(interest) / 100
     let CPY = Double(compoundsPerYear)
     let N = Double(noOfYears)
@@ -98,11 +98,11 @@ func findSavingsWithRC_PaymentValue(BeginPaymentTime: Bool, presentValue: Double
 
 }
 
-func findSavingsWith_FutureValue(BeginPaymentTime: Bool, presentValue: Double, interest: Double, compoundsPerYear: Double, noOfYears: Double, paymentValue: Double) -> Double {
+func findSavingsWithRC_FutureAmount(BeginPaymentTime: Bool, presentAmount: Double, interest: Double, compoundsPerYear: Double, noOfYears: Double, withRCAmount: Double) -> Double {
 
-    let PMT = Double(paymentValue)
+    let PMT = Double(withRCAmount)
     let I = Double(interest) / 100
-    let PV = Double(presentValue)
+    let PV = Double(presentAmount)
     let CPY = Double(compoundsPerYear)
     let N = Double(noOfYears)
 
@@ -118,11 +118,11 @@ func findSavingsWith_FutureValue(BeginPaymentTime: Bool, presentValue: Double, i
 
 }
 
-func findSavingsWithRC_NoOfYears(BeginPaymentTime: Bool, presentValue: Double, interest: Double, compoundsPerYear: Double, futureValue: Double, paymentValue: Double) -> Double {
+func findSavingsWithRC_NoOfYears(BeginPaymentTime: Bool, presentAmount: Double, interest: Double, compoundsPerYear: Double, futureAmount: Double, withRCAmount: Double) -> Double {
 
-    let FV = Double(futureValue)
-    let PV = Double(presentValue)
-    let PMT = Double(paymentValue)
+    let FV = Double(futureAmount)
+    let PV = Double(presentAmount)
+    let PMT = Double(withRCAmount)
     let I = Double(interest) / 100
     let CPY = Double(compoundsPerYear)
 

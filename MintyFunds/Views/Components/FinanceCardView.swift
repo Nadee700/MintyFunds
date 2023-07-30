@@ -9,11 +9,11 @@ import SwiftUI
 
 struct FinanceCardView: View {
     @State private var isHovered = false
-
+    @State private var isPresented = false
     var image: String
     var title: String
     var type: String
-
+    
     var body: some View {
         HStack(alignment: .center) {
             Image(image)
@@ -22,7 +22,7 @@ struct FinanceCardView: View {
                 .frame(width: 100)
                 .padding(.all, 15)
                 .scaleEffect(isHovered ? 1.1 : 1.0) // Scale up when hovered
-
+            
             VStack(alignment: .leading) {
                 Text(title)
                     .font(.system(size: 26, weight: .bold, design: .default))
@@ -48,6 +48,13 @@ struct FinanceCardView: View {
                 isHovered = hovered
             }
         }
+        .onTapGesture {
+            isPresented.toggle()
+        }
+        .sheet(isPresented: $isPresented, content: {
+            // The content of the bottom sheet here
+            BottomSheetView(title: title, isPresented: $isPresented)
+        })
     }
 }
 

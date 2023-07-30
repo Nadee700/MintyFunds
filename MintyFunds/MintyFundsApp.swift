@@ -11,7 +11,9 @@ import SwiftUI
 struct MintyFundsApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+           // ContentView()
+              //  .ignoresSafeArea(.keyboard)
+            SplashScreenView()
                 
         }
     

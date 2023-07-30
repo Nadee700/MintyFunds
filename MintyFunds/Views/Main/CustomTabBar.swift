@@ -32,7 +32,7 @@ struct CustomTabBar: View {
         }
         .padding()
         .background(
-            Color("Brown")
+            Color("Dark Purple")
                 .clipShape(TabCurve(tabPoint:getCurvePoint() - 15))
         )
         .overlay (
@@ -44,6 +44,7 @@ struct CustomTabBar: View {
         )
         .cornerRadius(10)
         .padding(.horizontal)
+        .background(Color("Light"))
     }
     // extracting point
     func getCurvePoint()->CGFloat {
@@ -54,15 +55,15 @@ struct CustomTabBar: View {
         }else {
             switch selectedTab {
             case "house":
-                return tabPoints[0]
+                return tabPoints[4]
             case "chart.bar":
-                return tabPoints[1]
+                return tabPoints[3]
             case "circle":
                 return tabPoints[2]
             case "key":
-                return tabPoints[3]
+                return tabPoints[1]
             default:
-                return tabPoints[4]
+                return tabPoints[0]
             }
         }
     }
