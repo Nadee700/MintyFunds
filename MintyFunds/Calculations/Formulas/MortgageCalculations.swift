@@ -155,3 +155,20 @@ func findMortgageTermsInMonths(interest: Double, mortageLoanAmount: Double, mont
     }
 }
 
+
+func amortizationSchedule(interest: Double, monthlyPayment: Double, termsInMonths: Double) -> [(month: Int, balance: Double, interestPaid: Double)] {
+    var remainingBalance = findMortgageLoanAmount(interest: interest, monthlyPayment: monthlyPayment, termsInMonths: termsInMonths)
+    var amortizationSchedule: [(month: Int, balance: Double, interestPaid: Double)] = []
+    let R = (interest / 100.0) / 12
+    
+    for month in 1...Int(termsInMonths) {
+        let interestPayment = remainingBalance * R
+        let principalPayment = monthlyPayment - interestPayment
+        remainingBalance -= principalPayment
+        
+        amortizationSchedule.append((month, remainingBalance, interestPayment))
+    }
+    
+    return amortizationSchedule
+}
+

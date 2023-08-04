@@ -22,15 +22,17 @@ struct MortgageView: View {
     @State private var interestFilled = false
     @State private var monthlyPaymentFilled = false
     @State private var termsInMonthsFilled = false
-    
+    @State private var schedule: [(month: Int, balance: Double, interestPaid: Double)] = []
+    @State private var isShowingAmortizationSheet = false
+
     var body: some View {
         VStack {
             Form {
                 VStack(alignment: .leading, spacing: 0) {
                     
-                    TextLabel(title: "Loan Amount [Rs]")
+                    TextLabel(title: "Mortgage Loan Amount [Rs]")
                     
-                    TextField("Enter loan amount here", text: $mortageLoanAmount)
+                    TextField("Enter mortgage loan amount here", text: $mortageLoanAmount)
                         .numbersOnly($mortageLoanAmount, includeDecimal: true)
                         .padding()
                         .border(Color("Light Purple"), width: 1)
@@ -42,7 +44,7 @@ struct MortgageView: View {
                     
                     TextLabel(title: "Interest Rate [%]")
                     
-                    TextField("Loan Amount", text: $interest)
+                    TextField("Enter Interest Rate", text: $interest)
                         .numbersOnly($interest, includeDecimal: true)
                         .padding()
                         .border(Color("Light Purple"), width: 1)
@@ -86,6 +88,21 @@ struct MortgageView: View {
                 .tint((Color("Light Purple")))
                 .cornerRadius(30)
                 .padding(.top,10)
+                
+                
+                Button(action:{
+                    isShowingAmortizationSheet = true
+                }, label:{
+                    Text("Show Amortization Schedule")
+                        .fontWeight(.bold)
+                        .frame(maxWidth:.infinity)
+                })
+                .buttonStyle(.borderedProminent)
+                .tint((Color("Light Purple")))
+                .cornerRadius(10)
+                .sheet(isPresented: $isShowingAmortizationSheet) {
+                    AmortizationTable(schedule: schedule)
+                }
             }
             .navigationTitle("Mortgage")
             
@@ -128,6 +145,7 @@ struct MortgageView: View {
         } else {
             alertMessage = "Please fill three fields for the Calculation "
         }
+      
         showAlert = true
     }
     
@@ -186,10 +204,27 @@ struct MortgageView: View {
                 monthlyPayment: monthlyPaymentValue
             )
             // Format the calculated terms in months to a string with two decimal places
-            self.termsInMonths = String(format: "%.2f", calculatedTermsInMonths)
+            self.termsInMonths = String(format: "%d", Int(round(calculatedTermsInMonths)))
             resetFilledValues()
             termsInMonthsFilled = true
         }
+        
+        displayAmotization()
+    }
+    
+    func displayAmotization() {
+        let mortageLoanAmountValue = !mortageLoanAmount.isEmpty ? Double(mortageLoanAmount) ?? 0 : 0
+        let interestValue = !interest.isEmpty ? Double(interest) ?? 0 : 0
+        let monthlyPaymentValue = !monthlyPayment.isEmpty ? Double(monthlyPayment) ?? 0 : 0
+        let noOfTermsAsMonths = !termsInMonths.isEmpty ? Double(termsInMonths) ?? 0 : 0
+  
+        self.schedule = amortizationSchedule(
+            interest: interestValue,
+            monthlyPayment: monthlyPaymentValue,
+            termsInMonths: noOfTermsAsMonths
+        )
+        
+        print(schedule)
     }
     
     // Save the Data into history view

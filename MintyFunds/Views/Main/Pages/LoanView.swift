@@ -175,7 +175,7 @@ struct LoanView: View {
                 monthlyPayment: monthlyPaymentValue
             )
             // Format the calculated terms in months to a string with two decimal places
-            self.termsInMonths = String(format: "%.2f", calculatedTermsInMonths)
+            self.termsInMonths = String(format: "%d", Int(round(calculatedTermsInMonths)))
             resetFilledValues()
             termsInMonthsFilled = true
             

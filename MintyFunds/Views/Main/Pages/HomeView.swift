@@ -25,7 +25,7 @@ struct HomeView: View {
             GeometryReader { proxy in
                 VStack {
                     ZStack {
-                        ForEach(1 ..< 12){ i in
+                        ForEach(1 ..< 10){ i in
                             Image("img\(i % 7)")
                                 .resizable()
                                 .frame(width: 50, height: 50)
@@ -72,18 +72,6 @@ struct HomeView: View {
                     }.padding(.bottom,12)
                     
                     VStack(spacing: 15) {
-                        NavigationLink {
-                            SavingsView()
-                        } label: {
-                            Text("Savings")
-                                .fontWeight(.bold)
-                        }
-                        .padding()
-                        .frame(maxWidth: proxy.size.width)
-                        .background(Color("Light Purple"))
-                        .cornerRadius(50)
-                        .shadow(radius: 10)
-                        .foregroundColor(.white)
                         
                         NavigationLink {
                             LoanView()
@@ -111,6 +99,18 @@ struct HomeView: View {
                         .shadow(radius: 10)
                         .foregroundColor(.white)
                         
+                        NavigationLink {
+                            SavingsView()
+                        } label: {
+                            Text("Savings")
+                                .fontWeight(.bold)
+                        }
+                        .padding()
+                        .frame(maxWidth: proxy.size.width)
+                        .background(Color("Light Purple"))
+                        .cornerRadius(50)
+                        .shadow(radius: 10)
+                        .foregroundColor(.white)
                         NavigationLink {
                             HelpView()
                         } label: {

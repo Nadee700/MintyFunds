@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5C40D6022A7D6E8900B3195C /* AmortizationTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C40D6012A7D6E8800B3195C /* AmortizationTable.swift */; };
+		5C40D6042A7D6EDA00B3195C /* TableRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C40D6032A7D6EDA00B3195C /* TableRow.swift */; };
 		5C73F68D2A6B8574001CC1EE /* MintyFundsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F68C2A6B8574001CC1EE /* MintyFundsApp.swift */; };
 		5C73F68F2A6B8574001CC1EE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C73F68E2A6B8574001CC1EE /* ContentView.swift */; };
 		5C73F6912A6B8575001CC1EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5C73F6902A6B8575001CC1EE /* Assets.xcassets */; };
@@ -39,6 +41,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5C40D6012A7D6E8800B3195C /* AmortizationTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmortizationTable.swift; sourceTree = "<group>"; };
+		5C40D6032A7D6EDA00B3195C /* TableRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableRow.swift; sourceTree = "<group>"; };
 		5C73F6892A6B8574001CC1EE /* MintyFunds.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MintyFunds.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5C73F68C2A6B8574001CC1EE /* MintyFundsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MintyFundsApp.swift; sourceTree = "<group>"; };
 		5C73F68E2A6B8574001CC1EE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -146,6 +150,7 @@
 				5C73F6C12A6C432C001CC1EE /* FinanceCardView.swift */,
 				5C73F6C82A6D2667001CC1EE /* TextLabel.swift */,
 				5CA0208E2A7560EC000390C8 /* BottomSheetView.swift */,
+				5C40D6032A7D6EDA00B3195C /* TableRow.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -162,6 +167,7 @@
 				5CA020932A757759000390C8 /* HistoryView.swift */,
 				5CA020972A75807E000390C8 /* SplashScreenView.swift */,
 				5CA020A12A76A13D000390C8 /* SavingsHistoryView.swift */,
+				5C40D6012A7D6E8800B3195C /* AmortizationTable.swift */,
 			);
 			path = Pages;
 			sourceTree = "<group>";
@@ -293,6 +299,7 @@
 				5CA020942A757759000390C8 /* HistoryView.swift in Sources */,
 				5CA020982A75807E000390C8 /* SplashScreenView.swift in Sources */,
 				5C73F6BF2A6C3FF1001CC1EE /* CardModifier.swift in Sources */,
+				5C40D6042A7D6EDA00B3195C /* TableRow.swift in Sources */,
 				5CA020962A757DAA000390C8 /* MortgageCalculation.swift in Sources */,
 				5C73F6B52A6BCE54001CC1EE /* CustomTabBar.swift in Sources */,
 				5C73F6C22A6C432C001CC1EE /* FinanceCardView.swift in Sources */,
@@ -307,6 +314,7 @@
 				5C73F6BD2A6C32F2001CC1EE /* HeaderView.swift in Sources */,
 				5CA0209C2A7635EE000390C8 /* LoanHistoryView.swift in Sources */,
 				5CA0208D2A755C8D000390C8 /* EndTextEditing.swift in Sources */,
+				5C40D6022A7D6E8900B3195C /* AmortizationTable.swift in Sources */,
 				5C73F6A82A6B9E30001CC1EE /* SavingsView.swift in Sources */,
 				5C73F6A62A6B9E24001CC1EE /* LoanView.swift in Sources */,
 				5C73F6B12A6BCD0A001CC1EE /* TabCurve.swift in Sources */,
@@ -439,13 +447,15 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MintyFunds/Preview Content\"";
+				DEVELOPMENT_TEAM = W2M989C6L2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -455,7 +465,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -467,13 +477,16 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MintyFunds/Preview Content\"";
+				DEVELOPMENT_TEAM = W2M989C6L2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				"INFOPLIST_KEY_UIUserInterfaceStyle[sdk=iphoneos*]" = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -483,7 +496,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

@@ -268,7 +268,7 @@ struct SavingsView: View {
                 futureAmount: futureAmountValue
             )
             // Format the calculated no of years to a string with two decimal places
-            self.noOfYears = String(format: "%.2f", calculatedWithoutRC_noOfYears)
+            self.noOfYears = String(format: "%d", Int(round(calculatedWithoutRC_noOfYears)))
             resetFilledValues()
             noOfYearsFilled = true
         }
@@ -335,7 +335,7 @@ struct SavingsView: View {
                 withRCAmount: withRCAmountValue
             )
             // Format the calculated no of years to a string with two decimal places
-            self.noOfYears = String(format: "%.2f", calculatedWithRC_noOfYears)
+            self.noOfYears = String(format: "%d", Int(round(calculatedWithRC_noOfYears)))
             resetFilledValues()
             noOfYearsFilled = true
         }
